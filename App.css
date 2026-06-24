@@ -1,0 +1,80 @@
+.app {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 28px;
+}
+
+@media (max-width: 720px) {
+  .app {
+    padding: 0 16px;
+  }
+}
+
+/* Glass morphism utility */
+.glass {
+  background: rgba(255, 255, 255, 0.25);
+  backdrop-filter: blur(12px) saturate(180%);
+  -webkit-backdrop-filter: blur(12px) saturate(180%);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.05);
+}
+
+/* Vibe card effect */
+.vibe-card {
+  transition: all 0.25s ease;
+  background: rgba(255, 255, 255, 0.6);
+  backdrop-filter: blur(4px);
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  box-shadow: 0 12px 28px -8px rgba(0, 0, 0, 0.06);
+}
+
+.vibe-card:hover {
+  transform: translateY(-6px) scale(1.01);
+  box-shadow: 0 24px 48px -12px rgba(0, 0, 0, 0.15);
+  border-color: rgba(255, 215, 150, 0.6);
+  background: rgba(255, 255, 255, 0.8);
+}
+
+/* Glow pulse animation */
+.glow-pulse {
+  animation: softPulse 4s infinite alternate;
+}
+
+@keyframes softPulse {
+  0% { opacity: 0.7; }
+  100% { opacity: 1; }
+}
+
+/* Button primary */
+.btn-primary {
+  background: #1e1410;
+  color: #f5f1eb;
+  border: none;
+  padding: 14px 36px;
+  border-radius: 60px;
+  font-weight: 500;
+  font-size: 1rem;
+  letter-spacing: 0.3px;
+  transition: 0.3s;
+  box-shadow: 0 8px 24px rgba(30, 20, 16, 0.15);
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-family: 'Space Grotesk', sans-serif;
+}
+
+.btn-primary i {
+  transition: 0.2s;
+}
+
+.btn-primary:hover {
+  background: #b48b6b;
+  color: #1e1410;
+  transform: scale(1.02);
+  box-shadow: 0 12px 32px rgba(180, 139, 107, 0.3);
+}
+
+.btn-primary:hover i {
+  transform: translateX(6px);
+}
